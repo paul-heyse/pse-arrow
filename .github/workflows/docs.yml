@@ -53,7 +53,7 @@ jobs:
         id: docs-tools
         run: echo "tools=$(scripts/cargo-bin/cargo-pse-correctness run -p xtask --bin xtask --no-default-features --locked -- docs tool-specs)" >> "$GITHUB_OUTPUT"
       - name: Install documentation tools
-        uses: taiki-e/install-action@3f74d7c16a4242f1c95561e98edc25d36adb4375 # v2.87.12
+        uses: taiki-e/install-action@501bf3595e5fdb7b77ce4ef5d2296dfecfe6602c # v2.91.3
         with:
           tool: ${{ steps.docs-tools.outputs.tools }}
       - name: ADR index is current
@@ -95,7 +95,7 @@ jobs:
           fail: true
           output: lychee-report.md
       - name: upload the Pages artifact
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: docs/book
 
