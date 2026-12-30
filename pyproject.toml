@@ -22,7 +22,7 @@ quality = [
 # Frozen numerical oracle releases move only with deliberate reference requalification.
 test = [
   "scipy-stubs==1.18.1.1; python_full_version >= '3.12'",
-  "pyarrow==25.0.1",
+  "pyarrow==26.0.1",
   "numpy==2.5.3; python_full_version >= '3.12'",
   "numpy==2.4.6; python_full_version < '3.12'",
   "scipy==1.18.1; python_full_version >= '3.12'",
