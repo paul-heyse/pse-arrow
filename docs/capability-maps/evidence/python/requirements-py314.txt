@@ -5,6 +5,6 @@ flexparser==0.4
 msgspec==0.21.1
 numpy==2.5.3
 platformdirs==4.11.8
-pyarrow==25.0.1
+pyarrow==26.0.1
 scipy==1.18.1
 typing-extensions==4.16.0
